@@ -6,7 +6,13 @@ A simple React application to manage shared expenses with friends. You can add f
 
 ## 🚀 Live Demo
 
-👉 https://travel-list-reactjs-w-j.netlify.app/
+👉 https://eat-n-split-reactjs-w-j.netlify.app/
+
+---
+
+## 📸 Preview
+
+![App Screenshot](./public/project-screenshot.png)
 
 ---
 
@@ -43,20 +49,14 @@ A simple React application to manage shared expenses with friends. You can add f
 
 ---
 
-## 📸 Screenshots
-
-![App Screenshot](./public/project-screenshot.png)
-
----
-
 ## ⚙️ Installation & Setup
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/eat-n-split-app.git
+git clone https://github.com/iamtheasad/eat-n-split-reactjs-w-j.git
 
 # Navigate to project folder
-cd eat-n-split-app
+cd eat-n-split-reactjs-w-j
 
 # Install dependencies
 npm install
@@ -75,6 +75,8 @@ npm start
 - Component composition
 - Lifting state up
 - Immutable state updates
+
+**Note:** This project was developed as part of my learning journey.
 
 ---
 
@@ -103,12 +105,6 @@ function handleSplitBill(value) {
 - 📱 Responsive UI
 - 🧾 Transaction history
 - 🔐 Authentication system
-
----
-
-## 🙌 Credits
-
-This project is learning purpose only. It's not real project.
 
 ---
 
